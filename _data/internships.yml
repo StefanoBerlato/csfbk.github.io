@@ -3092,3 +3092,72 @@ projects:
       - programming experience in Rust or Go
       - familiarity with security protocols or formal methods is a plus
     timeFrame: From February 2027 onward (typically 6 months, extendible to 9 months)
+
+  - id: p-2026-cs-007
+    title: Functional Encryption for Expressive Cryptographic Access Control
+    published: '2026-12-14'
+    applicationEnd: 2027-02-12 23:59
+    year: 2026
+    description: |-
+      Cryptographic Access Control (CAC) is the practice of enforcing Access Control (AC) policies through cryptography: data are encrypted with symmetric Data Encryption Keys (DEKs), which are then selectively shared with authorized users via asymmetric Key Encryption Keys (KEKs).
+
+      Although CAC can provide end-to-end confidentiality and integrity for sensitive data both at rest and in transit, the permissions it can natively express are limited. Possessing a DEK only allows an authorized user to read the associated data by decrypting it. Hence, "read" is the only permission that CAC can enforce natively, while "write" often requires (semi-trusted) intermediaries. In short, CAC enables fine-grained distribution of coarse-grained permissions.
+
+      However, some scenarios may require for more types of permissions beyond "read". For instance, consider an automotive scenario in which a municipality must compute the average speed of vehicles over certain road stretches to identify the best location to install a speed bump. One may say that CAC would suffice in this case, as the municipality could obtain the encrypted speeds of individual vehicles via CAC, decrypt them, and compute the average over plaintext data. However, drivers may be reluctant to share their individual speeds, lest they incur fines.
+
+      A possible solution to the aforementioned scenario is Functional Encryption (FE). In simple terms, FE is a cryptographic primitive that allows the decryption of specific functions computed over encrypted data without revealing the data themselves. In practice, FE is used for computing mathematical operations over encrypted data, such as weighted sums, averages, polynomial evaluations, threshold checks, statistics, boolean conditions, and dot product. Concretely, FE generates evaluation keys corresponding to the evaluation of functions over encrypted data, thus allowing more fine-grained permissions. 
+
+      This project aims to understand whether FE can alleviate the limited expressivity of permissions in policies enforced with CAC, and whether there exist scenarios whose requirements can be satisfied by a combination of CAC and FE only – and not by just using either.
+
+      This project provides the opportunity to acquire the fundamentals of scientific research, collaborate with researchers, and explore cutting-edge and relevant research topics while allowing applicants to design, propose, and implement their own ideas. Depending on the results, this project may lead to a publishable outcome.
+
+      Further Information
+
+      <ul>
+
+      <li>two complementary dimensions of FE expressivity may be explored:</li>
+
+      <ul>
+
+      <li>for the same encrypted data, multiple evaluation keys, corresponding to different functions, can be generated a posteriori. Intuitively, the more functions are supported, the more information leaks (function diversity);</li>
+
+      <li>an evaluation key can restrict the evaluation of a function to a subset of the encrypted data (data subsets). For instance, a hospital may access its own patients' data but not those of other hospitals, while all data reside in the same encrypted database; an evaluation key could allow a function to be evaluated only on the data of a specific hospital;</li>
+
+      </ul>
+
+      <li>FE restricts to numerical data (e.g., integers or real numbers) and well-defined functions. Mapping non-numerical data to numerical ones (e.g., keyword search) may be possible but suboptimal;</li>
+
+      <li>it is important to define who the data producer/owner and the data aggregator are, and whether they coincide; this depends on the scenario, and so do the resulting privacy, trust, confidentiality, and leakage considerations.</li>
+
+      <li>Attribute-Based Encryption (ABE) enriched with homomorphic properties could greatly simplify the work, at the cost of a very limited set of supported functions and issues in key management. Conversely, it may be worth investigating the use of FE in place of ABE for CAC.</li>
+
+      <li>possibly related work:</li>
+
+      <ul>
+
+      <li>https://eprint.iacr.org/2024/1857</li>
+
+      <li>https://link.springer.com/chapter/10.1007/978-3-030-64840-4_16</li>
+
+      </ul>
+
+      </ul>
+    type: IT
+    level:
+      - MSc
+    unit:
+      - ALEPH
+    supervisor:
+      - GiacomoBrandi
+      - StefanoBerlato
+    objectives:
+      - This project aims to understand whether FE can alleviate the limited expressivity of permissions in policies enforced with CAC, and whether there exist scenarios whose requirements can be satisfied by a combination of CAC and FE only – and not by just using either.
+    topics:
+      - Applied Cryptography
+      - Cryptographic Access Control
+      - Functional Encryption
+    prerequisites:
+      - Background in cryptography (or in computer science with an interest in cryptography).
+      - Programming experience in Rust or Go.
+      - Familiarity with encryption primitives beyond symmetric/asymmetric basics is a plus.
+    timeFrame: From March 2027 onward (typically 6 months, extendible to 9 months)
