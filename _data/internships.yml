@@ -3071,7 +3071,6 @@ projects:
       </ul>
       The Center for Cybersecurity of FBK has been working on a proposal for an architectural design and formalization of a context-aware KMS addressing the aforementioned shortcomings. The proposal is currently theoretical and relies on state-transition systems, embracing a policy-as-code paradigm for expressing key management policies following a declarative approach. Hence, the main objectives of this project are to translate the proposed design and formalization into a concrete software implementation, either by developing a working prototype or an extension of OpenBao, and apply it to a relevant use case.
       This project provides the opportunity to acquire the fundamentals of scientific research, collaborate with researchers, and explore cutting-edge and relevant research topics while allowing applicants to design, propose, and implement their own ideas. Depending on the results, this project may lead to a publishable outcome and a concrete contribution to the open source ecosystem.
-      
       <h5>Further Information</h5>
       Besides the main objectives, this project can be tailored to include one or more of the activities below depending on the applicant's interests and background:
       <ul>
